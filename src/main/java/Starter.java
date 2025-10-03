@@ -1,0 +1,19 @@
+import javafx.application.Application;
+import javafx.fxml.FXMLLoader;
+import javafx.scene.Scene;
+import javafx.stage.Stage;
+
+public class Starter extends Application {
+    public static void main(String[] args) {
+        launch();
+    }
+    @Override
+    public void start(Stage stage) throws Exception {
+        Scene scene = new Scene((FXMLLoader.load
+                (getClass().getResource("view/clothifystore_register_login_form.fxml"))));
+        scene.getStylesheets().add(getClass().getResource("css/clothifystore_register_login_styles.css").toExternalForm());
+        stage.setScene(scene);
+        stage.setTitle("Owner Register and Login");
+        stage.show();
+
+    }}

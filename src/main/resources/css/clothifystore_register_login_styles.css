@@ -1,0 +1,37 @@
+
+.head-label {
+    -fx-text-fill: blue;
+    -fx-border-color: #131082;
+    -fx-border-width: 0 0 0 5px;
+    -fx-padding: 0 0 0 5px;
+}
+
+.login-btn {
+    -fx-background-color: linear-gradient(to bottom right, #14098c, #242568);
+    -fx-background-radius: 5px;
+    -fx-cursor: hand;
+    -fx-text-fill: #fff;
+    -fx-font-size: 14px;
+}
+
+.login-btn:hover {
+    -fx-background-color: linear-gradient(to bottom right, #201774, #39399a);
+}
+
+.textfield {
+    -fx-border-color: linear-gradient(to bottom right, #1d0f89, #322861);
+    -fx-border-width: 2px;
+}
+
+.border-color{
+
+    -fx-border-color: linear-gradient(to bottom right, #890f0f, #61282b);
+    -fx-border-width: 2px;
+}
+
+
+
+
+
+
+

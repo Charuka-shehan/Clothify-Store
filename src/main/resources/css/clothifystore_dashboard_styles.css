@@ -1,0 +1,101 @@
+/* Header styling */
+.header {
+    -fx-background-color: linear-gradient(to bottom right, #09108c, #252468);
+    -fx-border-color: #fff;
+    -fx-border-width: 0 0 8px 0;
+}
+
+/* Navigation Form styling */
+.nav-form {
+    -fx-background-color: linear-gradient(to bottom right, #1b0f89, #2c2861);
+}
+
+/* Navigation Button styling */
+.nav-btn {
+    -fx-background-color: transparent;
+    -fx-border-color: #fff;
+    -fx-border-width: 4px;
+    -fx-cursor: hand;
+    -fx-text-fill: #fff;
+    -fx-font-size: 14px;
+}
+
+/* Navigation Button hover styling */
+.nav-btn:hover {
+    -fx-background-color: #fff;
+    -fx-text-fill: #000;
+    -fx-padding: 0; /* This seems to be inherited or a mistake, consider its effect */
+}
+
+/* Logout button styling */
+.logout {
+    -fx-background-color: #106abf;
+    -fx-padding: 5px;
+    -fx-cursor: hand;
+    -fx-background-radius: 50px;
+}
+
+/* Logout button hover styling */
+.logout:hover {
+    -fx-background-color: #a71931;
+}
+
+/* Shadow effect */
+.shadow {
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.5), 5,0,0,0);
+}
+
+/* White background class */
+.white-bg {
+    -fx-background-color: #fff;
+}
+
+/* Radius class */
+.radius {
+    -fx-background-radius: 8px;
+}
+
+/* Transparent class */
+.transparent {
+    -fx-background-color: transparent;
+}
+
+/* Table View styling */
+.table-view {
+    -fx-background-color: transparent;
+    -fx-padding: 0;
+    -fx-border-color: linear-gradient(to bottom right, #1b0f89, #2c2861);
+    -fx-border-radius: 5px;
+    -fx-border-width: 1.5px;
+}
+
+/* Table View Column Header Background styling */
+.table-view .column-header-background {
+    -fx-background-color:linear-gradient(to bottom right, #1b0f89, #2c2861);
+    -fx-background-radius: 5px 5px 0 0;
+    -fx-background-insets: 0 0 0 0;
+}
+
+/* Table View Column Header Filter styling */
+.table-view .column-header, .filter {
+    -fx-background-color: transparent;
+    -fx-size: 40px;
+}
+
+/* Table View Column Header Label styling */
+.table-view .column-header .label {
+    -fx-text-fill: #fff;
+}
+
+/* General Button styling (appears to be a different button than .nav-btn) */
+.btn {
+    -fx-background-color: linear-gradient(to bottom right, #1b0f89, #2c2861); /* Note: one image shows #098c53, #246861 here */
+    -fx-cursor: hand;
+    -fx-text-fill: #fff;
+    -fx-font-size: 14px;
+}
+
+/* General Button hover styling */
+.btn:hover {
+    -fx-background-color: linear-gradient(to bottom right, #0f22b5, #39489a);
+}
